@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_today"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_employees"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Employees" />
+        <item
+            android:id="@+id/nav_departments"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Departments" />
+        <item
+            android:id="@+id/nav_attendance"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Attendance" />
+        <item
+            android:id="@+id/nav_leave_requests"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Leave Requests" />
+        <item
+            android:id="@+id/nav_advance_salary"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Advance Salary" />
+        <item
+            android:id="@+id/nav_payroll"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Payroll" />
+        <item
+            android:id="@+id/nav_chat"
+            android:icon="@android:drawable/stat_notify_chat"
+            android:title="Messages" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>
